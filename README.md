@@ -1,6 +1,8 @@
 # 烬狱回响 · EMBERFALL
 
 > 像素风 Roguelite 横版动作游戏（玩法对标《死亡细胞 Dead Cells》）——**整个游戏就是一个 `index.html` 文件**，代码 / 美术 / 音效 / 动画数据全部内联，无需安装、无需联网。
+>
+> **🕹️ 在线直接玩**：<https://fan-and-tian.github.io/emberfall/>
 
 ## 🎮 怎么玩
 
